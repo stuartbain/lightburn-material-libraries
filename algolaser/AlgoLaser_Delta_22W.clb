@@ -1,0 +1,1868 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnLibrary DisplayName="AlgoLaser Delta 22W (Official)">
+    <Material name="3K Carbon Fiber Board">
+        <Entry Thickness="0.2000" Desc="Cut 0.2mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="3K Carbon Fiber Board/0.2000/Cut 0.2mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="0.5000" Desc="Cut 0.5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="3K Carbon Fiber Board/0.5000/Cut 0.5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Bamboo">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Bamboo/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="8.5000" Desc="Cut 8.5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Bamboo/8.5000/Cut 8.5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Basswood Plywood">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="416.667"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="11.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="6.0000" Desc="Cut 6mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/6.0000/Cut 6mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="8.0000" Desc="Cut 8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/8.0000/Cut 8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="13.0000" Desc="Cut 13mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/13.0000/Cut 13mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="14.0000" Desc="Cut 14mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/14.0000/Cut 14mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut 20mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood Plywood/20.0000/Cut 20mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="15"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Birch Plywood">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Plywood/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="416.667"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="4.0000" Desc="Cut 4mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Plywood/4.0000/Cut 4mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="6.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="6.0000" Desc="Cut 6mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Plywood/6.0000/Cut 6mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="9.0000" Desc="Cut 9mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Plywood/9.0000/Cut 9mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Plywood/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="3"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Black ABS Sheet">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black ABS Sheet/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="500"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="0.8000" Desc="Cut 0.8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black ABS Sheet/0.8000/Cut 0.8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="20"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="2.0000" Desc="Cut 2mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black ABS Sheet/2.0000/Cut 2mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="11.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black ABS Sheet/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="6.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="4.0000" Desc="Cut 4mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black ABS Sheet/4.0000/Cut 4mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="6.0000" Desc="Cut 6mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black ABS Sheet/6.0000/Cut 6mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Black Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="6.0000" Desc="Cut 6mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/6.0000/Cut 6mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="8.0000" Desc="Cut 8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/8.0000/Cut 8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="4"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut 20mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/20.0000/Cut 20mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="4"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="25.0000" Desc="Cut 25mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/25.0000/Cut 25mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="30.0000" Desc="Cut 30mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/30.0000/Cut 30mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="45.0000" Desc="Cut 45mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Acrylic/45.0000/Cut 45mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="15"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Black Cardboard">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Cardboard/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="500"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut 1mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Cardboard/1.0000/Cut 1mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="18.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="2.5000" Desc="Cut 2.5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Black Cardboard/2.5000/Cut 2.5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Coated Duplex Board">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Coated Duplex Board/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="500"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut 1mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Coated Duplex Board/1.0000/Cut 1mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="18.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="2.0000" Desc="Cut 2mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Coated Duplex Board/2.0000/Cut 2mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Coated Metal">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Coated Metal/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Cold Rolled Sheet">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cold Rolled Sheet/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="33.3333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Colored Canvas">
+        <Entry Thickness="0.6000" Desc="Cut 0.6mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Colored Canvas/0.6000/Cut 0.6mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="33.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Colored Paper">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Colored Paper/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="833.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="0.2000" Desc="Cut 0.2mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Colored Paper/0.2000/Cut 0.2mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="166.667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Corrugated Board">
+        <Entry Thickness="2.0000" Desc="Cut 2mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Corrugated Board/2.0000/Cut 2mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="33.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Corrugated Board/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="16.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Denim">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Denim/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="0.7000" Desc="Cut 0.7mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Denim/0.7000/Cut 0.7mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="30"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="0.8000" Desc="Cut 0.8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Denim/0.8000/Cut 0.8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="30"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Dry Leaves">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Dry Leaves/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="500"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Eucalyptus Plywood">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Eucalyptus Plywood/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="250"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Eucalyptus Plywood/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Eucalyptus Plywood/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Eucalyptus Plywood/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="4"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Eucalyptus Plywood/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <numPasses Value="6"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Gray Cardboard">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Gray Cardboard/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="666.667"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut 1mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Gray Cardboard/1.0000/Cut 1mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="20"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="2.0000" Desc="Cut 2mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Gray Cardboard/2.0000/Cut 2mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="8.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Gray Cardboard/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="6.0000" Desc="Cut 6mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Gray Cardboard/6.0000/Cut 6mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Green Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Green Acrylic/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Green Acrylic/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Green Acrylic/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="8.0000" Desc="Cut 8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Green Acrylic/8.0000/Cut 8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="4"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Leather">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Leather/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="833.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.5000" Desc="Cut 1.5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Leather/1.5000/Cut 1.5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="2.0000" Desc="Cut 2mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Leather/2.0000/Cut 2mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="MDF">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="666.667"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <numPasses Value="6"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Navy Blue Canvas">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Navy Blue Canvas/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Orange Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Orange Acrylic/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Paulownia Plank">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="250"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="16.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="11.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="8.0000" Desc="Cut 8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/8.0000/Cut 8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="8.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut 20mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paulownia Plank/20.0000/Cut 20mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="3"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Pine Board">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="416.667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="19.0000" Desc="Cut 19mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/19.0000/Cut 19mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="3"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut 20mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/20.0000/Cut 20mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="3"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="30.0000" Desc="Cut 30mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Pine Board/30.0000/Cut 30mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Polyvinyl Chloride">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Polyvinyl Chloride/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="500"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Polyvinyl Chloride/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="26.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Polyvinyl Chloride/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="15"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Polyvinyl Chloride/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="5"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Red Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Acrylic/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Acrylic/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Acrylic/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Acrylic/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="6"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Red Oak">
+        <Entry Thickness="8.0000" Desc="Cut 8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Oak/8.0000/Cut 8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="2.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Oak/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="2.1667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Oak/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="3"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Oak/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="4"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut 20mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Oak/20.0000/Cut 20mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="4"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="25.0000" Desc="Cut 25mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Oak/25.0000/Cut 25mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Red Translucent Acrylic">
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Red Translucent Acrylic/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Rubber">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Rubber/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="500"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut 1mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Rubber/1.0000/Cut 1mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="6.6667"/>
+                <numPasses Value="3"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Stainless Steel">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Stainless Steel/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="50"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="White ABS Sheet">
+        <Entry Thickness="1.0000" Desc="Cut 1mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White ABS Sheet/1.0000/Cut 1mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="White Canvas">
+        <Entry Thickness="0.6000" Desc="Cut 0.6mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Canvas/0.6000/Cut 0.6mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="16.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="White Cardboard">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Cardboard/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="250"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut 1mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Cardboard/1.0000/Cut 1mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="18.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="2.5000" Desc="Cut 2.5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Cardboard/2.5000/Cut 2.5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Cardboard/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="10"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="White Oak">
+        <Entry Thickness="8.0000" Desc="Cut 8mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Oak/8.0000/Cut 8mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut 10mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Oak/10.0000/Cut 10mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="2.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="12.0000" Desc="Cut 12mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Oak/12.0000/Cut 12mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut 15mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Oak/15.0000/Cut 15mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="4"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut 20mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="White Oak/20.0000/Cut 20mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="3.3333"/>
+                <numPasses Value="5"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Yellow Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Yellow Acrylic/-1.0000/Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="333.333"/>
+                <overscan Value="0"/>
+                <interval Value="0.05"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut 3mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Yellow Acrylic/3.0000/Cut 3mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut 5mm">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Yellow Acrylic/5.0000/Cut 5mm"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="1.6667"/>
+                <numPasses Value="2"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+</LightBurnLibrary>

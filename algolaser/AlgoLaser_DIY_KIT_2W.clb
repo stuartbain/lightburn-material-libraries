@@ -1,0 +1,887 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnLibrary>
+    <Material name="Birch Plywood">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="50"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Basswood Plywood">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="50"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Eucalyptus Plywood">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="133.3333"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Pine Board">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="50"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Paulownia Plank">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="100"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Mdf">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="166.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Cherry Wood">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="100"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Walnut">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="166.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Black Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="200"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Green Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="66.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Orange Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="16.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Yellow Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="8.3333"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Red Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="66.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Polyvinyl Chloride">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="133.3333"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Gray Cardboard">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="66.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="White Cardboard">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="33.3333"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Black Cardboard">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="33.3333"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Coated Duplex Board">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="66.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Leather">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="166.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Colored Paper">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="66.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Navy Blue Canvas">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="166.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Denim">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="166.6667"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Rubber">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="100"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Black Abs Sheet">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="33.3333"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Bamboo">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="33.3333"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Dry Leaves">
+        <Entry Thickness="-1.0000" Desc="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value="Engrave"/>
+                <minPower Value="100"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="100"/>
+                <maxPower2 Value="100"/>
+                <speed Value="200"/>
+                <kerf Value="0"/>
+                <zOffset Value="0"/>
+                <enableLaser1 Value="1"/>
+                <enableLaser2 Value="0"/>
+                <priority Value="0"/>
+                <frequency Value="20000"/>
+                <PPI Value="200"/>
+                <enablePPI Value="0"/>
+                <doOutput Value="1"/>
+                <hide Value="0"/>
+                <runBlower Value="1"/>
+                <autoBlower Value="0"/>
+                <numPasses Value="1"/>
+                <zPerPass Value="0"/>
+                <scanOpt Value="mergeAll"/>
+                <bidir Value="1"/>
+                <crossHatch Value="0"/>
+                <overscan Value="0"/>
+                <overscanPercent Value="2.5"/>
+                <interval Value="0.05"/>
+                <angle Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+</LightBurnLibrary>
